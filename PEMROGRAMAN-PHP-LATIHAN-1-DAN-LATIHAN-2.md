@@ -47,14 +47,33 @@ Langkah-Langkah Pengerjaan
 
 8. coding pada latihan 2
 
+   LATIHAN2.HTML
+
+   ![image](https://user-images.githubusercontent.com/62321226/84524970-09424080-ad05-11ea-9d0d-e4b8cc2148d6.png)
+
+   LATIHAN2.PHP
+
+   ![image](https://user-images.githubusercontent.com/62321226/84525002-1bbc7a00-ad05-11ea-91e5-a42b58a852db.png)
+
 9. lalu simpan program di folder latihan2 dengan nama file "latihan2.html" dan "latihan2.php"
+
+   ![image](https://user-images.githubusercontent.com/62321226/84525066-38f14880-ad05-11ea-9e3a-d0ebc0bff9f9.png)
 
 10. setelah itu jalankan di browser dengan menuliskan alamat http://localhost/latihan2/latihan2.html
 
+    ![image](https://user-images.githubusercontent.com/62321226/84525112-51616300-ad05-11ea-90c7-86ac3ba5b82f.png)
+
 11. dan isi data nya seperti gambar di bawah ini
 
+    ![image](https://user-images.githubusercontent.com/62321226/84525127-59210780-ad05-11ea-86d5-53a808abae22.png)
+
 12. setelah isi data lalu bisa di kirim dan akan muncul seperti gambar dibawah ini, jika ingin kembali maka bisa mengklik 
-  "BACK"
+    "BACK"
+
+    ![image](https://user-images.githubusercontent.com/62321226/84525152-64743300-ad05-11ea-928b-20eb7211a0d3.png)
+
+
+
 
 
 
