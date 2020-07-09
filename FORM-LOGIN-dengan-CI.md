@@ -6,6 +6,8 @@ KELAS PRAKTIKUM/MATKUL: C
 
 
 
+
+
 Langkah- Langkah Pengerjaan
 
 1. Pertama membuat file phpinfo. Untuk pengecekan versi php karena membutuhkan  Web server dengan PHP versi 7.2 ke atas dan MYSQL 5.1 ke atas untuk 
@@ -26,8 +28,7 @@ Langkah- Langkah Pengerjaan
 
 5. mengcoding pada User.php
  
-   ![image](https://user-images.githubusercontent.com/62321226/87040518-04e14880-c21b-11ea-93c2-0d5d79e51d5c.png)
-
+   
 6. mengcoding pada user_view
    
    ![image](https://user-images.githubusercontent.com/62321226/87040429-debba880-c21a-11ea-852c-9eff0c34cdfb.png)
@@ -43,8 +44,7 @@ Langkah- Langkah Pengerjaan
 
 9. mengcoding pada Database
 
-   ![image](https://user-images.githubusercontent.com/62321226/87040397-d3687d00-c21a-11ea-916f-9b6bbab61415.png)
-
+  
 10. setelah itu membuat database di localhost/phpmyadmin/. sebelumnya jalankan dulu xampp aktifkan mysql dan apache.
 
 11. dengan nama database form_login, serta membuat table dengan nama table user
