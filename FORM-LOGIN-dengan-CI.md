@@ -27,8 +27,9 @@ Langkah- Langkah Pengerjaan
    ![image](https://user-images.githubusercontent.com/62321226/87040364-c9467e80-c21a-11ea-8ec1-8404f3c64a1b.png)
 
 5. mengcoding pada User.php
- 
-   
+
+   ![image](https://user-images.githubusercontent.com/62321226/87044485-c51d5f80-c220-11ea-97b0-238a80cd4ffd.png)
+
 6. mengcoding pada user_view
    
    ![image](https://user-images.githubusercontent.com/62321226/87040429-debba880-c21a-11ea-852c-9eff0c34cdfb.png)
@@ -44,7 +45,8 @@ Langkah- Langkah Pengerjaan
 
 9. mengcoding pada Database
 
-  
+   ![image](https://user-images.githubusercontent.com/62321226/87044509-d1a1b800-c220-11ea-960b-3136c621f974.png)
+
 10. setelah itu membuat database di localhost/phpmyadmin/. sebelumnya jalankan dulu xampp aktifkan mysql dan apache.
 
 11. dengan nama database form_login, serta membuat table dengan nama table user
