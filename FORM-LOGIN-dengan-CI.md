@@ -21,15 +21,28 @@ Langkah- Langkah Pengerjaan
 
 4. lalu coding pada login.php
 
+   ![image](https://user-images.githubusercontent.com/62321226/87040364-c9467e80-c21a-11ea-8ec1-8404f3c64a1b.png)
+
 5. mengcoding pada User.php
+ 
+   ![image](https://user-images.githubusercontent.com/62321226/87040518-04e14880-c21b-11ea-93c2-0d5d79e51d5c.png)
 
 6. mengcoding pada user_view
+   
+  ![image](https://user-images.githubusercontent.com/62321226/87040429-debba880-c21a-11ea-852c-9eff0c34cdfb.png)
 
 7. mengcoding pada Models M_User
-
+   
+   ![image](https://user-images.githubusercontent.com/62321226/87040436-e4b18980-c21a-11ea-8054-745d0ef44b12.png)
+ 
 8. mengcoding pada user_form
+   
+   ![image](https://user-images.githubusercontent.com/62321226/87040472-f3983c00-c21a-11ea-9049-d8db8a5affd2.png)
+   ![image](https://user-images.githubusercontent.com/62321226/87040500-fd21a400-c21a-11ea-95c5-442656733ff5.png)
 
 9. mengcoding pada Database
+
+   ![image](https://user-images.githubusercontent.com/62321226/87040397-d3687d00-c21a-11ea-916f-9b6bbab61415.png)
 
 10. setelah itu membuat database di localhost/phpmyadmin/. sebelumnya jalankan dulu xampp aktifkan mysql dan apache
 
