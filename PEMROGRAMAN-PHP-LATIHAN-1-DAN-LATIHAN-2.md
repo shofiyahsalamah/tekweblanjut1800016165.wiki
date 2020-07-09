@@ -75,7 +75,7 @@ Langkah-Langkah Pengerjaan
     ![image](https://user-images.githubusercontent.com/62321226/84525152-64743300-ad05-11ea-928b-20eb7211a0d3.png)
 
 
-
+  NOTE: ka mohon maaf untuk data (file tugas) yang di code pada praktikum minggu ini tertimpa oleh data di code pada praktikum yang baru
 
 
 
