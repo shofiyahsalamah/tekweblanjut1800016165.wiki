@@ -78,6 +78,6 @@ Langkah- Langkah Pengerjaan
 
 18. berikut tampilan perintah untuk mengisi email dan password
 
-   
+   ![image](https://user-images.githubusercontent.com/62321226/87043663-9ce13100-c21f-11ea-8a6a-1ed86c16543d.png)
 
  
