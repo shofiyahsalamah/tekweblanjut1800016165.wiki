@@ -8,16 +8,17 @@ KELAS PRAKTIKUM/MATKUL: C
 
 Langkah- Langkah Pengerjaan
 
-1. Pertama membuat file phpinfo. Untuk pengecekan versi php karena membutuhkan  Web server dengan PHP versi 7.2 ke atas dan MYSQL 5.1 ke atas untuk menggunakan basisdata.
+1. Pertama membuat file phpinfo. Untuk pengecekan versi php karena membutuhkan  Web server dengan PHP versi 7.2 ke atas dan MYSQL 5.1 ke atas untuk 
+   menggunakan basisdata.
 
    ![image](https://user-images.githubusercontent.com/62321226/87037992-4d970280-c217-11ea-94e1-807040e373bf.png)
 
 
-2. Cek versi php di browser. Dengan mengetikkan localhost/phpinfo.php/
+2. Cek versi php di browser. Dengan mengetikkan localhost/phpinfo.php/.
 
    ![image](https://user-images.githubusercontent.com/62321226/87038099-74553900-c217-11ea-9f26-ed072059a96d.png)
 
-3. setelah itu melakukan instalasi CI
+3. setelah itu melakukan instalasi CI.
 
 4. lalu coding pada login.php
 
@@ -29,7 +30,7 @@ Langkah- Langkah Pengerjaan
 
 6. mengcoding pada user_view
    
-  ![image](https://user-images.githubusercontent.com/62321226/87040429-debba880-c21a-11ea-852c-9eff0c34cdfb.png)
+   ![image](https://user-images.githubusercontent.com/62321226/87040429-debba880-c21a-11ea-852c-9eff0c34cdfb.png)
 
 7. mengcoding pada Models M_User
    
@@ -44,32 +45,39 @@ Langkah- Langkah Pengerjaan
 
    ![image](https://user-images.githubusercontent.com/62321226/87040397-d3687d00-c21a-11ea-916f-9b6bbab61415.png)
 
-10. setelah itu membuat database di localhost/phpmyadmin/. sebelumnya jalankan dulu xampp aktifkan mysql dan apache
+10. setelah itu membuat database di localhost/phpmyadmin/. sebelumnya jalankan dulu xampp aktifkan mysql dan apache.
 
 11. dengan nama database form_login, serta membuat table dengan nama table user
 
-12. lalu untuk mengetes gunakan cmd  (C:\xampp\htdocs\login_form\cmd). di cmd ketikkan c:/xampp/php/php spark serve
+    ![image](https://user-images.githubusercontent.com/62321226/87042802-58a16100-c21e-11ea-8d35-a3f6b7be17d8.png)
+    ![image](https://user-images.githubusercontent.com/62321226/87042823-61923280-c21e-11ea-99a6-397facd0b7bc.png)
 
-13. lalu akan muncul link http://localhost:8080. lalu salin link dan buka pada browser
+12. lalu untuk mengetes gunakan cmd  (C:\xampp\htdocs\login_form\cmd). di cmd ketikkan c:/xampp/php/php spark serve.
+    
+    ![image](https://user-images.githubusercontent.com/62321226/87042849-69ea6d80-c21e-11ea-8d73-b12cf649b08d.png)
 
-14. untuk melihat tampilan pada aplikasi yang telah dibuat maka tambahkan kata login (http://localhost:8080/login)
+13. lalu akan muncul link http://localhost:8080. lalu salin link dan buka pada browser.
+    
+    ![image](https://user-images.githubusercontent.com/62321226/87043001-a322dd80-c21e-11ea-9de2-9d67c1091a62.png)
 
-15. berikut tampilan pada Form Login
+14. untuk melihat tampilan pada aplikasi yang telah dibuat maka tambahkan kata login (http://localhost:8080/login).
+
+15. berikut tampilan pada Form Login.
 
     ![image](https://user-images.githubusercontent.com/62321226/87041885-162b5480-c21d-11ea-96ee-cbfb0bb6293b.png)
 
-
-
-16. jika telah mengisi email dan password dengan benar lalu mengklik login maka akan menuju halaman home dan akan menampilkan halaaman seperti berikut. dan bisa mengklik logout jika ingin keluar dari halaman home tersebut
+16. jika telah mengisi email dan password dengan benar lalu mengklik login maka akan menuju halaman home dan akan menampilkan halaaman seperti berikut. 
+    dan bisa mengklik logout jika ingin keluar dari halaman home tersebut.
     
     ![image](https://user-images.githubusercontent.com/62321226/87041922-25120700-c21d-11ea-84f2-c5ea81f37444.png)
     ![image](https://user-images.githubusercontent.com/62321226/87041950-30653280-c21d-11ea-9e3a-d625363ce77e.png)
 
-17. berikut tampilan jika tidak mengisi email dan password dengan benar
+17. berikut tampilan jika tidak mengisi email dan password dengan benar.
   
     ![image](https://user-images.githubusercontent.com/62321226/87041970-378c4080-c21d-11ea-998d-aa28b4eeb70a.png)
 
-18. berikut tampilan jika belum mengisi email dan password
-    ![image](https://user-images.githubusercontent.com/62321226/87042008-41ae3f00-c21d-11ea-962e-621c70570614.png)
+18. berikut tampilan perintah untuk mengisi email dan password
+
+   
 
  
