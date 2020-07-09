@@ -56,12 +56,20 @@ Langkah- Langkah Pengerjaan
 
 15. berikut tampilan pada Form Login
 
+    ![image](https://user-images.githubusercontent.com/62321226/87041885-162b5480-c21d-11ea-96ee-cbfb0bb6293b.png)
+
+
+
 16. jika telah mengisi email dan password dengan benar lalu mengklik login maka akan menuju halaman home dan akan menampilkan halaaman seperti berikut. dan bisa mengklik logout jika ingin keluar dari halaman home tersebut
+    
+    ![image](https://user-images.githubusercontent.com/62321226/87041922-25120700-c21d-11ea-84f2-c5ea81f37444.png)
+    ![image](https://user-images.githubusercontent.com/62321226/87041950-30653280-c21d-11ea-9e3a-d625363ce77e.png)
 
 17. berikut tampilan jika tidak mengisi email dan password dengan benar
+  
+    ![image](https://user-images.githubusercontent.com/62321226/87041970-378c4080-c21d-11ea-998d-aa28b4eeb70a.png)
 
-18 berikut tampilan jika belum mengisi email dan password
+18. berikut tampilan jika belum mengisi email dan password
+    ![image](https://user-images.githubusercontent.com/62321226/87042008-41ae3f00-c21d-11ea-962e-621c70570614.png)
 
-20.
-
-19. 
+ 
