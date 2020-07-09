@@ -10,7 +10,12 @@ Langkah- Langkah Pengerjaan
 
 1. Pertama membuat file phpinfo. Untuk pengecekan versi php karena membutuhkan  Web server dengan PHP versi 7.2 ke atas dan MYSQL 5.1 ke atas untuk menggunakan basisdata.
 
+   ![image](https://user-images.githubusercontent.com/62321226/87037992-4d970280-c217-11ea-94e1-807040e373bf.png)
+
+
 2. Cek versi php di browser. Dengan mengetikkan localhost/phpinfo.php/
+
+   ![image](https://user-images.githubusercontent.com/62321226/87038099-74553900-c217-11ea-9f26-ed072059a96d.png)
 
 3. setelah itu melakukan instalasi CI
 
